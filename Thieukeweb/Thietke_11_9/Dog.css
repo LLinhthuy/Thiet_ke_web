@@ -1,0 +1,26 @@
+.main-content article header {
+    background-color: #98c3e8;
+    color: #5c94c4;
+    padding: 0px;
+    margin: 0px;
+    list-style: none;
+}
+
+table{
+    width: 600px;
+}
+
+table, td, th, tr{
+    border-collapse: collapse;
+    border: 1px solid #0b0b0b;
+    padding: 8px;
+}
+
+tbody tr:nth-child(odd):not(.group-row) {
+      background: #d2d6db;
+    }
+.tag-list img{
+    width: 200px;
+    border: 2px solid #666;
+    margin: -100px 1550px;
+}
